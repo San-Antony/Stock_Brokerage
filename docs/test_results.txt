@@ -1,0 +1,7 @@
+...............................                                          [100%]
+31 passed in 0.07s
+O1 EXECUTED 
+O2 EXECUTED 
+O3 EXECUTED 
+O4 REJECTED BR-05, BR-11
+Python 3.13.5
