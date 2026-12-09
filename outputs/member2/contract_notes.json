@@ -1,0 +1,86 @@
+[
+  {
+    "order": {
+      "order_id": "O1",
+      "client_id": "DEMO1",
+      "symbol": "DUMMY",
+      "side": "BUY",
+      "product": "DELIVERY",
+      "quantity": 10,
+      "price": "100",
+      "trading_date": "2026-12-07",
+      "timestamp": "2026-12-07 09:30:00"
+    },
+    "trade_value": "1000",
+    "brokerage": "0.00",
+    "stt": "1.00",
+    "exchange_charge": "0.03",
+    "sebi_fee": "0.00",
+    "stamp_duty": "0.15",
+    "gst": "0.01",
+    "total_charges": "1.19"
+  },
+  {
+    "order": {
+      "order_id": "O2",
+      "client_id": "DEMO1",
+      "symbol": "DUMMY",
+      "side": "SELL",
+      "product": "DELIVERY",
+      "quantity": 20,
+      "price": "100",
+      "trading_date": "2026-12-07",
+      "timestamp": "2026-12-07 09:31:00"
+    },
+    "trade_value": "2000",
+    "brokerage": "0.00",
+    "stt": "2.00",
+    "exchange_charge": "0.07",
+    "sebi_fee": "0.00",
+    "stamp_duty": "0.00",
+    "gst": "0.01",
+    "total_charges": "2.08"
+  },
+  {
+    "order": {
+      "order_id": "O3",
+      "client_id": "DEMO1",
+      "symbol": "DUMMY",
+      "side": "SELL",
+      "product": "INTRADAY",
+      "quantity": 100,
+      "price": "100",
+      "trading_date": "2026-12-07",
+      "timestamp": "2026-12-07 09:32:00"
+    },
+    "trade_value": "10000",
+    "brokerage": "3.00",
+    "stt": "2.50",
+    "exchange_charge": "0.35",
+    "sebi_fee": "0.01",
+    "stamp_duty": "0.00",
+    "gst": "0.60",
+    "total_charges": "6.46"
+  },
+  {
+    "order": {
+      "order_id": "O3-AUTO",
+      "client_id": "DEMO1",
+      "symbol": "DUMMY",
+      "side": "BUY",
+      "product": "INTRADAY",
+      "quantity": 100,
+      "price": "105",
+      "trading_date": "2026-12-07",
+      "timestamp": "2026-12-07 15:20:00"
+    },
+    "trade_value": "10500",
+    "brokerage": "3.15",
+    "stt": "0.00",
+    "exchange_charge": "0.36",
+    "sebi_fee": "0.01",
+    "stamp_duty": "0.32",
+    "gst": "0.63",
+    "total_charges": "4.47"
+  }
+]

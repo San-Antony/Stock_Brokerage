@@ -1,0 +1,54 @@
+[
+  {
+    "order_id": "O1",
+    "status": "EXECUTED",
+    "accepted": true,
+    "failed_rule_ids": [],
+    "rejection_reasons": [],
+    "required_margin": "1000",
+    "available_cash": "20000",
+    "eligible_collateral": "1800.00",
+    "trade_value": "1000",
+    "holdings_shortfall": 0
+  },
+  {
+    "order_id": "O2",
+    "status": "EXECUTED",
+    "accepted": true,
+    "failed_rule_ids": [],
+    "rejection_reasons": [],
+    "required_margin": "0",
+    "available_cash": "19498.81",
+    "eligible_collateral": "1300.00",
+    "trade_value": "2000",
+    "holdings_shortfall": 0
+  },
+  {
+    "order_id": "O3",
+    "status": "EXECUTED",
+    "accepted": true,
+    "failed_rule_ids": [],
+    "rejection_reasons": [],
+    "required_margin": "2000.00",
+    "available_cash": "21096.73",
+    "eligible_collateral": "1300.00",
+    "trade_value": "10000",
+    "holdings_shortfall": 0
+  },
+  {
+    "order_id": "O4",
+    "status": "REJECTED",
+    "accepted": false,
+    "failed_rule_ids": [
+      "BR-11"
+    ],
+    "rejection_reasons": [
+      "Price outside permitted band"
+    ],
+    "required_margin": "0",
+    "available_cash": "20090.2700",
+    "eligible_collateral": "300.0000",
+    "trade_value": "7200",
+    "holdings_shortfall": 0
+  }
+]
