@@ -1,0 +1,130 @@
+[
+  {
+    "date": "2026-12-07",
+    "ledger": [
+      {
+        "date": "2026-12-07",
+        "client_id": "DEMO1",
+        "amount": "-1.19",
+        "reason": "trade charges",
+        "balance": "19998.81"
+      },
+      {
+        "date": "2026-12-07",
+        "client_id": "DEMO1",
+        "amount": "-2.08",
+        "reason": "trade charges",
+        "balance": "19996.73"
+      },
+      {
+        "date": "2026-12-07",
+        "client_id": "DEMO1",
+        "amount": "-6.46",
+        "reason": "trade charges",
+        "balance": "19990.27"
+      },
+      {
+        "date": "2026-12-07",
+        "client_id": "DEMO1",
+        "amount": "-20.00",
+        "reason": "BR-08 pledge fee",
+        "balance": "19970.27"
+      },
+      {
+        "date": "2026-12-07",
+        "client_id": "DEMO1",
+        "amount": "-554.47",
+        "reason": "BR-06 square off",
+        "balance": "19415.80"
+      }
+    ],
+    "holdings": [
+      {
+        "client_id": "DEMO1",
+        "symbol": "DUMMY",
+        "total": 100,
+        "pledged": 25,
+        "sold_today": 20
+      }
+    ],
+    "margin": [
+      {
+        "client_id": "DEMO1",
+        "available_cash": "20515.80",
+        "eligible_collateral": "1862.50",
+        "ledger_balance": "19415.80"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "ledger": [
+      {
+        "date": "2026-12-07",
+        "client_id": "DEMO1",
+        "amount": "-1.19",
+        "reason": "trade charges",
+        "balance": "19998.81"
+      },
+      {
+        "date": "2026-12-07",
+        "client_id": "DEMO1",
+        "amount": "-2.08",
+        "reason": "trade charges",
+        "balance": "19996.73"
+      },
+      {
+        "date": "2026-12-07",
+        "client_id": "DEMO1",
+        "amount": "-6.46",
+        "reason": "trade charges",
+        "balance": "19990.27"
+      },
+      {
+        "date": "2026-12-07",
+        "client_id": "DEMO1",
+        "amount": "-20.00",
+        "reason": "BR-08 pledge fee",
+        "balance": "19970.27"
+      },
+      {
+        "date": "2026-12-07",
+        "client_id": "DEMO1",
+        "amount": "-554.47",
+        "reason": "BR-06 square off",
+        "balance": "19415.80"
+      },
+      {
+        "date": "2026-12-08",
+        "client_id": "DEMO1",
+        "amount": "-1000.00",
+        "reason": "delivery buy",
+        "balance": "18415.80"
+      },
+      {
+        "date": "2026-12-08",
+        "client_id": "DEMO1",
+        "amount": "2000.00",
+        "reason": "delivery sell",
+        "balance": "20415.80"
+      }
+    ],
+    "holdings": [
+      {
+        "client_id": "DEMO1",
+        "symbol": "DUMMY",
+        "total": 90,
+        "pledged": 25,
+        "sold_today": 0
+      }
+    ],
+    "margin": [
+      {
+        "client_id": "DEMO1",
+        "available_cash": "20415.80",
+        "eligible_collateral": "2362.50",
+        "ledger_balance": "20415.80"
+      }
+    ]
+  }
+]

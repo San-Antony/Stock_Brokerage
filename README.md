@@ -44,3 +44,6 @@ Header-only files are allowed; missing headers or malformed values fail with an 
 - `docs/`: architecture and assumptions.
 
 See decision log before integrating real project data. The actual CSVs and Member 2 code were not supplied. Standard library CSV is used instead of pandas to preserve Decimal strings and minimize dependencies.
+
+## Member 2 prototype
+See [Member 2 guide](docs/member2.md). Run `python -m src.member2_main`.
